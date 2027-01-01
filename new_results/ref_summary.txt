@@ -1,0 +1,32 @@
+X-SDD, reference images removed from the test set; accuracy and P@50 (%), no test-set statistics
+5 reference images per class, 3 draws, 5 seeds; vision model gemma3:4b
+texture source | defect text | acc | sd across draws | P@50
+gemma3:1b | same LLM, from name | 13.5 | 0.0 | 11.2
+gemma3:1b | gemma3:4b, from name | 14.3 | 0.1 | 15.9
+gemma3:1b | gemma3:4b, from reference images | 20.4 | 10.6 | 17.6
+qwen3:1.7b | same LLM, from name | 15.2 | 0.1 | 14.1
+qwen3:1.7b | gemma3:4b, from name | 14.6 | 0.0 | 13.4
+qwen3:1.7b | gemma3:4b, from reference images | 22.9 | 10.3 | 12.5
+llama3.2:3b | same LLM, from name | 15.4 | 0.1 | 17.9
+llama3.2:3b | gemma3:4b, from name | 15.4 | 0.0 | 21.9
+llama3.2:3b | gemma3:4b, from reference images | 25.7 | 6.3 | 19.0
+gemma3:4b | same LLM, from name | 14.7 | 0.0 | 17.1
+gemma3:4b | gemma3:4b, from name | 14.7 | 0.0 | 17.1
+gemma3:4b | gemma3:4b, from reference images | 25.4 | 3.5 | 21.2
+qwen3:4b-instruct | same LLM, from name | 8.7 | 0.1 | 21.1
+qwen3:4b-instruct | gemma3:4b, from name | 14.5 | 0.0 | 18.2
+qwen3:4b-instruct | gemma3:4b, from reference images | 24.2 | 8.1 | 17.1
+pooled | same LLM, from name | 13.4 | 0.1 | 20.6
+pooled | gemma3:4b, from name | 15.2 | 0.0 | 25.6
+pooled | gemma3:4b, from reference images | 24.7 | 8.2 | 22.9
+
+First description per class, draw 1:
+finishing roll printing: The image displays a narrow, elongated, linear pattern, likely caused by finishing roll printing, with a relatively low contrast against the steel surface. This defect appears as a dark, vertical streak extending across the frame, exhibiting a somewhat irregular, yet predominantly straight, orientation.
+iron sheet ash: The image reveals a small, irregularly shaped dark spot with a rough, granular texture, appearing as iron sheet ash scattered across the steel surface. The defect has a low contrast against the surrounding gray background and appears to be concentrated in a localized area.
+oxide scale of plate system: The image reveals a rough, mottled surface texture characterized by irregular, plate-like oxide scales scattered across the steel strip. These scales appear as dark, raised patches with a somewhat random orientation, creating a significant contrast against the lighter background.
+oxide scale of temperature system: The image reveals a speckled surface texture comprised of numerous small, dark spots, likely indicative of an oxide scale. These spots are relatively uniform in size and density across the strip, exhibiting low contrast against the lighter gray background.
+red iron sheet: The image reveals a scattering of dark, irregular, elongated spots, predominantly oriented vertically, across the surface of the steel strip. These defects appear as high-contrast, needle-like shapes, with a somewhat patchy extent, suggesting a localized surface imperfection.
+slag inclusion: The image reveals a prominent, dark-colored slag inclusion exhibiting a fibrous, elongated texture and oriented vertically along the strip’s length, creating a high-contrast disruption of the steel surface. The inclusion appears as a dense, irregular streak extending across a significant portion of the visual field.
+surface scratch: The image reveals a narrow, linear scratch that runs horizontally across the surface, exhibiting a low contrast against the gray steel and appearing as a subtle groove. The scratch's orientation is predominantly horizontal, with a slight taper in its width as it extends across the strip.
+
+finished

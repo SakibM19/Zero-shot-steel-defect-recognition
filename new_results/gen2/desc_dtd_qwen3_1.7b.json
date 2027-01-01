@@ -1,0 +1,378 @@
+{
+  "banded": [
+    "The banded texture appears as a series of alternating light and dark bands, varying in width and spacing, with consistent orientation and density, creating a visual pattern that suggests a layered or striated surface.",
+    "The banded texture appears as a series of alternating light and dark bands, with each band oriented in the same direction, varying in density and contrast to create a layered, irregular pattern.",
+    "A 'banded' texture appears as alternating light and dark bands running parallel to each other, with varying widths and spacing, creating a linear, repetitive pattern across the surface.",
+    "The banded texture appears as a series of alternating light and dark bands, with varying widths and spacing, oriented in a consistent direction, and exhibiting a moderate contrast and density.",
+    "The banded texture appears as alternating, parallel stripes of varying widths, with each band progressively shifting in orientation, creating a rhythmic, repetitive pattern that enhances the surface's depth and complexity.",
+    "The banded texture appears as a series of parallel, alternating stripes with varying widths, forming a repeating pattern that runs vertically or horizontally across the surface. The bands vary in density and contrast, creating a distinct, directional visual structure."
+  ],
+  "blotchy": [
+    "A blotchy texture appears as irregular, uneven patterns with varying shades, irregular shapes, and a mix of light and dark areas, creating a rough, inconsistent surface appearance.",
+    "A 'blotchy' texture appears as a random, irregular pattern of light and dark areas, with varying intensities and irregular shapes, creating a sense of organic, tactile variation on the surface.",
+    "A 'blotchy' texture appears as a random, irregular pattern of light and dark patches with varying sizes and densities, creating a rough, uneven surface appearance.",
+    "A 'blotchy' texture appears as a chaotic, irregular pattern of light and dark areas, with varying intensities, overlapping marks, and a heterogeneous distribution of density and contrast.",
+    "A 'blotchy' texture appears as a random, irregular pattern of light and dark areas, with varying sizes and orientations, creating a coarse, heterogeneous surface appearance.",
+    "A blotchy texture appears as irregular, uneven patterns with varying intensity and direction, creating a mosaic-like appearance that lacks uniformity and has a rough, inconsistent surface."
+  ],
+  "braided": [
+    "The braided texture appears as a complex, interwoven pattern of fine, irregular ridges and grooves, with varying orientations and densities, creating a dynamic, layered visual effect.",
+    "A 'braided' texture appears as a complex, interwoven pattern of fine, parallel lines with alternating directions, creating a dense, layered appearance in a grayscale close-up.",
+    "A 'braided' texture appears as a complex, interwoven pattern of ridges and grooves, with alternating directions and densities, creating a dynamic, layered visual effect that suggests movement and complexity.",
+    "A 'braided' texture appears as a complex, interwoven pattern of dark and light bands, with alternating directions and varying widths, creating a visually dynamic and layered surface.",
+    "A 'braided' texture appears as a complex, interwoven pattern of alternating ridges and valleys, with irregular, overlapping ridges that create a sense of dynamic movement and layered complexity, varying in density and contrast.",
+    "A 'braided' texture appears as a series of intertwined, overlapping lines with varying widths and directions, creating a complex, dynamic pattern that mimics the interlacing of fibers or strands."
+  ],
+  "bubbly": [
+    "A bubbly texture appears as a series of irregular, clustered depressions and raised areas in a grayscale close-up, with varying depth, spacing, and contrast, creating a dynamic, uneven surface pattern.",
+    "The bubbly texture appears as a series of irregular, uneven depressions and ridges with varying sizes and directions, creating a mosaic-like pattern with high contrast and uneven density.",
+    "A bubbly texture appears as a mosaic of small, irregularly shaped protrusions with varied heights and depths, arranged in a disordered pattern, creating a rugged, uneven surface with high contrast and a slight irregularity.",
+    "A bubbly texture appears as a series of irregular, uneven bumps with varying sizes and depths, creating a chaotic yet rhythmic pattern that contrasts sharply with the surrounding surface, giving it a dynamic, frothy appearance.",
+    "The bubbly texture appears as a series of irregular, uneven depressions and elevations with varying depths, creating a dynamic, chaotic pattern that contrasts sharply with the surrounding surface, enhancing visual interest through its uneven, organic shape and high contrast.",
+    "The texture appears as a series of light, uneven bumps with varied heights, forming a loosely clustered, irregular pattern that contrasts sharply with the surrounding surface."
+  ],
+  "bumpy": [
+    "A 'bumpy' texture appears as irregular, uneven ridges with varying heights, random orientation, sparse density, and moderate contrast, creating a surface that feels rough and uneven.",
+    "The texture appears as a series of irregular, uneven ridges and valleys with varying depths, creating a rough, uneven surface.",
+    "A 'bumpy' texture appears as irregular, uneven patterns with varying heights and depths, marked by sharp contrasts and a dense, irregular distribution of marks, oriented in a random or irregular fashion.",
+    "A 'bumpy' texture appears as irregular, uneven patterns with varying heights, arranged in a rough, uneven surface, marked by high and low areas, creating a tactile, irregular appearance.",
+    "The texture appears rugged and uneven, with irregular, overlapping ridges and valleys, varying in height and depth, creating a chaotic, dynamic pattern.",
+    "The texture appears as irregular, uneven lines with varying depths and angles, creating a fragmented, uneven surface that contrasts sharply with the smooth background."
+  ],
+  "chequered": [
+    "A chequered texture appears as alternating light and dark squares or rectangles, with consistent orientation and density, creating a grid-like pattern that contrasts sharply, giving it a distinct, repetitive visual structure.",
+    "A 'chequered' texture appears as a pattern of alternating dark and light squares, with uniform spacing and orientation, creating a rhythmic, repetitive visual effect.",
+    "A 'chequered' texture appears as a repetitive, alternating pattern of light and dark squares, with regular spacing and consistent orientation, creating a visual rhythm that alternates between high and low contrast.",
+    "A chequered texture consists of alternating dark and light squares, arranged in a repetitive, geometric pattern, with varying sizes and spacing, creating a balanced interplay of contrast and density.",
+    "A 'chequered' texture appears as a repetitive, alternating pattern of light and dark squares or rectangles, with consistent spacing and orientation, creating a visual rhythm that contrasts smoothly across the surface.",
+    "A 'chequered' texture in a grayscale close-up reveals a repetitive, alternating pattern of light and dark squares, with consistent spacing and orientation, creating a visually balanced, rhythmic surface appearance."
+  ],
+  "cobwebbed": [
+    "A 'cobwebbed' texture appears as a intricate, interwoven pattern of small, irregular shapes with varying densities and contrasts, forming a mesh-like structure that suggests a rough, uneven surface.",
+    "A 'cobwebbed' texture appears as a intricate, irregular pattern with small, fine marks, varying in orientation and density, creating a delicate, web-like appearance with subtle contrast.",
+    "A 'cobwebbed' texture appears as a intricate, web-like pattern with varying density, contrasting light and dark areas, and a loose, irregular arrangement of marks, creating a visually complex and organic surface appearance.",
+    "A 'cobwebbed' texture appears as a sparse, irregular pattern with alternating dense and sparse regions, forming a web-like structure that is slightly elongated and slightly curved, with varying contrast and density.",
+    "A 'cobwebbed' texture appears as a intricate, fine-grained pattern with overlapping, interwoven lines that form a dense, repetitive network, varying in direction and spacing, creating a sense of depth and movement.",
+    "A 'cobwebbed' texture features a delicate, interlaced pattern of small, irregular marks with varying densities, arranged in a loose, winding, and somewhat chaotic arrangement, creating a soft, feathery appearance with low contrast and subtle variations in direction."
+  ],
+  "cracked": [
+    "A 'cracked' texture in a grayscale close-up photo appears as a series of uneven, irregular ridges with varying depths and spacing, oriented at an angle, characterized by low contrast and a rough, uneven surface pattern.",
+    "A 'cracked' texture in a grayscale close-up photo appears as a pattern of irregular, jagged lines with varying widths, arranged in a directional, uneven layout, conveying a sense of surface instability and irregularity.",
+    "A 'cracked' texture in a grayscale close-up photo appears as irregular, uneven patterns with varied orientations and densities, creating a fragmented, uneven surface that suggests prior mechanical stress or wear.",
+    "A 'cracked' texture in a grayscale close-up photo appears as a pattern of irregular, uneven lines with varying widths and directions, creating a fractured, uneven surface that contrasts sharply with the surrounding area.",
+    "A 'cracked' texture appears as a series of irregular, uneven ridges with varying depths and angles, creating a fragmented, uneven surface that shows signs of wear or damage, with low contrast and a non-uniform pattern.",
+    "A cracked texture in a grayscale close-up photo appears as a jagged, irregular pattern with varying levels of contrast, arranged in a non-uniform, directional grid, showing visible fissures and uneven surfaces."
+  ],
+  "crosshatched": [
+    "A crosshatched texture appears as a series of closely packed, parallel lines with varying line widths, creating a dense, interwoven pattern that enhances the surface's depth and texture.",
+    "A crosshatched texture appears as a series of parallel lines with varying widths, arranged in a zigzag or wavy pattern, creating a dense, overlapping layer of fine detail that gives the surface a rough, tactile appearance.",
+    "A crosshatched texture appears as a series of overlapping, closely spaced lines in a grayscale close-up, creating a dense, directional pattern with varying line widths and angles, resulting in a visually complex, irregular surface appearance.",
+    "A crosshatched texture appears as a series of closely spaced, intersecting lines with varying angles and densities, creating a subtle, layered visual effect that suggests a rough, textured surface.",
+    "A crosshatched texture appears as a series of overlapping, irregular lines in a grayscale image, with varying line widths, angles, and directions, creating a layered, dense pattern that mimics the appearance of rough or weathered surfaces.",
+    "A crosshatched texture appears as a series of overlapping, densely packed lines with varied directions and intensities, creating a visually complex, layered pattern that mimics a rough, uneven surface."
+  ],
+  "crystalline": [
+    "The crystalline texture appears as a grid-like pattern with uniform spacing, alternating light and dark bands, reflecting a structured, ordered surface arrangement.",
+    "The crystalline texture appears as a series of interlocking, geometric patterns with uniform spacing and sharp contrasts, arranged in a structured, orderly manner.",
+    "A crystalline texture appears as a structured, ordered pattern with alternating light and dark bands, revealing a consistent direction and density, creating a visually distinct, repetitive, and somewhat aligned surface appearance.",
+    "The crystalline texture appears as a grid-like pattern with distinct, angular marks, varying in size and spacing, creating a structured, repetitive visual appearance.",
+    "A crystalline texture appears as a mosaic of uniform, interlocking patterns with varying densities and contrasts, forming a structured, ordered arrangement that suggests a hierarchical, layered surface.",
+    "A crystalline texture appears as a intricate, repeating pattern of alternating light and dark bands, with distinct orientation and density, creating a layered, structured appearance."
+  ],
+  "dotted": [
+    "The texture appears as a series of evenly spaced, light and dark dots, creating a rhythmic, almost organic pattern that alternates in density and intensity, giving it a subtle, layered appearance.",
+    "A 'dotted' texture appears as scattered, irregularly spaced marks with varying intensities, arranged in a random pattern, creating a surface that feels uneven and tactile.",
+    "A 'dotted' texture appears as a series of small, irregular marks with varying intensity, arranged in a random pattern, varying in density and spacing, creating a visual effect of intermittent light and shadow.",
+    "A dotted texture appears as a series of irregular, evenly spaced dots with varying sizes, arranged in a random pattern, creating a subtle, uneven surface. The dots have low contrast and are oriented at different angles, giving the texture a soft, fragmented appearance.",
+    "A 'dotted' texture appears as a series of small, irregularly spaced dots with varying sizes, arranged in a random or irregular pattern, creating a subtle, uneven surface appearance.",
+    "A dotted texture appears as a series of irregular, spaced marks with varying intensity, forming a random yet structured pattern that alternates between light and dark, creating a sense of movement and depth."
+  ],
+  "fibrous": [
+    "The fibrous texture appears as a wavy, irregular pattern with varying densities and contrasts, resembling a tangled web of fine, fibrous strands that run in random directions.",
+    "The fibrous texture appears as a network of irregular, wavy lines with varying widths, directional alignment, and interwoven patterns, creating a sense of randomness and uneven distribution.",
+    "The fibrous texture appears as a coarse, irregular pattern with alternating dark and light bands, varying in density and contrast, and oriented at angles that suggest a directional arrangement.",
+    "The fibrous texture appears as a mosaic of irregular, wavy lines with varying directions and densities, creating a loose, heterogeneous pattern that contrasts sharply between light and dark areas.",
+    "The fibrous texture appears as a wavy, irregular pattern with varying line widths, direction, and spacing, creating a loose, interwoven network of elongated lines.",
+    "The fibrous texture appears as a varied pattern of fine, uneven lines with varying densities, orientations, and contrasts, creating a surface that feels rough and irregular."
+  ],
+  "flecked": [
+    "The texture exhibits a subtle, irregular pattern of light and dark spots, varying in size and spacing, creating a mosaic-like appearance with a low contrast.",
+    "A 'flecked' texture appears as a random distribution of small, irregular light and dark spots, varying in size and spacing, with a varied orientation and density, creating a mosaic-like pattern that contrasts slightly within the image.",
+    "The 'flecked' texture appears as a mosaic of small, irregularly spaced marks with varying intensities, creating a pattern that is both random and organized, with marks oriented at different angles and varying in density and contrast.",
+    "A 'flecked' texture appears as a cluster of small, irregularly shaped marks with varying sizes and orientations, forming a random, uneven pattern with low contrast and high density.",
+    "A 'flecked' texture appears as a random, uneven pattern of light and dark spots, with varying sizes and densities, creating a visual contrast that mimics a scattered, irregular surface.",
+    "A 'flecked' texture in a grayscale close-up photo appears as random, irregular dots of varying sizes and intensities, with a non-uniform distribution, varying in orientation and density, creating a subtle yet distinct visual pattern."
+  ],
+  "freckled": [
+    "A freckled texture appears as a mosaic of small, irregularly spaced light and dark spots, creating a subtle, organic pattern that varies in size and intensity, with a rough, uneven surface and low contrast.",
+    "A freckled texture appears as a mosaic of small, irregular light and dark spots, varying in size and spacing, with a directional pattern that mimics the natural distribution of light and shadow on the surface.",
+    "A freckled texture appears as a mosaic of small, irregular light and dark spots, with varied sizes and orientations, creating a subtle, uneven pattern that resembles a natural, irregular surface.",
+    "A freckled texture appears as a mosaic of small, irregular light and dark patches, varying in size and spacing, with a random orientation and uneven contrast, creating a surface that feels textured and organic.",
+    "A freckled texture appears as a mosaic of small, irregularly spaced light and dark spots, varying in size and intensity, with a directional pattern that suggests a surface texture influenced by minor irregularities or micro-scale ridges.",
+    "A freckled texture appears as a mosaic of small, uneven light and dark patches, varying in size and intensity, with a directional pattern that suggests a surface texture resulting from repetitive, irregular indentations or bumps."
+  ],
+  "frilly": [
+    "A frilly texture appears as a delicate, intricate pattern with fine, wavy lines and varying contrast, creating a soft, delicate appearance.",
+    "The frilly texture appears as a delicate, wavy pattern with soft, uneven edges, varying in density and contrast, creating a gentle, irregular surface.",
+    "The frilly texture appears as a delicate, intricate pattern with soft, undulating lines and slight variation in density, creating a delicate, lace-like appearance with gentle contrast.",
+    "The frilly texture appears as a delicate, irregular pattern with fine, wavy lines, varying in density and contrast, giving it a soft, irregular, and slightly uneven appearance.",
+    "A frilly texture appears as a delicate, intricate pattern with fine, uneven lines, varying in direction and density, creating a soft, wavy surface with slight irregularities and subtle contrast.",
+    "The frilly texture appears as a series of irregular, overlapping patterns with soft, blurred edges, varying in density and contrast, creating a delicate, ornamental surface appearance."
+  ],
+  "gauzy": [
+    "The gauzy texture appears as a soft, diffused pattern with irregular, overlapping marks that create a hazy, semi-translucent appearance, varying in density and contrast.",
+    "A gauzy texture appears as a subtle, hazy pattern with varying density and contrast, resembling a loose, fibrous network of light and shadow that creates a soft, diffused appearance.",
+    "A 'gauzy' texture appears as a soft, diffused pattern with irregular, fine-grained marks that vary in density and contrast, creating a sense of blur and depth.",
+    "The gauzy texture appears as a soft, translucent pattern with fine, irregular marks that create a hazy, diffused appearance, varying in density and contrast.",
+    "The gauzy texture appears as a soft, hazy pattern with fine, overlapping filaments that vary in density and direction, creating a diffuse, semi-translucent appearance.",
+    "A gauzy texture appears as a soft, hazy, and slightly diffused pattern in a grayscale close-up, with irregular, overlapping marks that suggest a porous or fibrous surface, varying in density and orientation, creating a blurred, almost translucent appearance."
+  ],
+  "grid": [
+    "A grid texture in a grayscale close-up photo appears as a repetitive, ordered pattern of parallel lines, varying in spacing and thickness, creating a structured, uniform surface with consistent contrast and density.",
+    "A grid texture appears as a repetitive, structured pattern of alternating light and dark squares, with consistent spacing and orientation, creating a visual hierarchy that emphasizes direction and symmetry.",
+    "A grid texture appears as a repetitive, uniform pattern of intersecting lines in a grayscale image, with consistent spacing and direction, creating a structured, almost geometric appearance. The lines vary in thickness and density, enhancing the sense of depth and orientation.",
+    "A grid texture appears as a repetitive, regular pattern of alternating light and dark squares in a grayscale close-up, with consistent spacing and orientation, creating a structured, uniform appearance.",
+    "A grid texture in a grayscale close-up photo appears as a repetitive, linear pattern of alternating light and dark bands, arranged in a regular, uniform fashion, with consistent spacing and direction, creating a structured, rhythmic visual effect.",
+    "A grid texture in a grayscale close-up reveals a repetitive, geometric pattern with marks arranged in parallel lines, consistent in direction and spacing, creating a structured, uniform appearance with moderate contrast."
+  ],
+  "grooved": [
+    "The grooved texture appears as a series of parallel, repetitive lines with varying widths, creating a directional pattern that enhances surface visibility.",
+    "A 'grooved' texture appears as a series of parallel, evenly spaced ridges with consistent orientation, forming a structured, repetitive pattern that creates a sense of depth and movement on the surface.",
+    "A 'grooved' texture appears as a series of parallel, irregular ridges with varying depth and spacing, creating a pattern that is both linear and irregular, with moderate contrast and a dense, uneven distribution of grooves.",
+    "A 'grooved' texture appears as a series of parallel, repetitive lines with slight variations in spacing and depth, creating a linear, directional pattern that adds a sense of movement and structure to the surface.",
+    "A 'grooved' texture appears as a series of parallel, slightly offset lines with varying depths, creating a rugged, uneven surface pattern. The lines are oriented at an angle, spaced closely, and contrasted by varying light and dark areas.",
+    "A 'grooved' texture appears as a series of parallel, slightly irregular ridges with varying depth and spacing, creating a linear, repetitive pattern that contrasts subtly with the surrounding surface."
+  ],
+  "honeycombed": [
+    "A 'honeycombed' texture appears as a grid-like pattern with small, interlocking cells, varying in size and orientation, creating a fine, uneven surface that appears to be filled with tiny, irregular cavities.",
+    "A 'honeycombed' texture features a network of small, interconnected voids or gaps arranged in a hexagonal pattern, with varying sizes and densities, creating a surface that appears smooth but with a subtle, intricate network of depressions.",
+    "A 'honeycombed' texture appears as a dense, irregular network of small, overlapping depressions and ridges in a grayscale close-up, with varying depths and angles, creating a pattern that mimics the structure of a honeycomb. The surface is characterized by a high density of fine, contrasting lines that radiate in multiple directions, giving it a three-dimensional, layered appearance.",
+    "A 'honeycombed' texture appears as a pattern of small, irregular, interconnected gaps with varying sizes, arranged in a hexagonal or lattice-like structure, creating a subtle, intricate surface with high contrast and density.",
+    "A 'honeycombed' texture appears as a dense, irregular network of small, interconnected gaps with varying sizes and orientations, creating a fine, mesh-like pattern that resembles a honeycomb structure in grayscale.",
+    "A 'honeycombed' texture appears as a grid of small, parallel, slightly overlapping ridges in a grayscale image, with varying depths and angles, creating a dense, irregular pattern that mimics the appearance of honeycomb structures."
+  ],
+  "interlaced": [
+    "A 'interlaced' texture appears as a series of alternating dark and light bands, with a crisscross pattern, creating a visually complex and layered surface that alternates density and contrast.",
+    "The interlaced texture appears as a series of alternating light and dark bands, with a diagonal orientation and a moderate density, creating a visually dynamic yet structured pattern.",
+    "The interlaced texture appears as a series of alternating dark and light bands, with varying density and contrast, creating a visual pattern that alternates direction and spacing, resembling a woven or layered surface.",
+    "The interlaced texture appears as a series of alternating, closely spaced lines that weave across the surface in a repetitive, undulating pattern, creating a dense, overlapping grid that varies in direction and intensity.",
+    "The interlaced texture appears as a series of alternating dark and light bands, with a staggered pattern that creates a sense of movement and density, resembling a woven fabric.",
+    "The interlaced texture appears as a series of alternating light and dark bands, creating a wavy, repetitive pattern that alternates direction, with varying widths and spacing, giving it a dynamic, rhythmic appearance."
+  ],
+  "knitted": [
+    "The texture appears as a series of interlocking, irregular grooves with varying depths and angles, creating a rough, uneven surface. The pattern is denser in the center and less pronounced at the edges, with high contrast between light and dark regions.",
+    "A knitted texture appears as a series of interlocking, irregular patterns with varying depths and angles, creating a three-dimensional surface that is both smooth and textured, with high contrast and a dense, repetitive arrangement.",
+    "The texture appears as a series of interlocking, irregular ridges with varying depths, forming a layered, asymmetrical pattern that contrasts sharply between light and dark areas, creating a dynamic, organic appearance.",
+    "A knitted texture appears as a series of interwoven, irregularly spaced, zig-zag-like patterns with varying intensities, creating a visually complex and dynamic surface that alternates between dense and sparse areas, enhancing the sense of depth and movement.",
+    "A knitted texture appears as a series of interlaced, irregular, and varying density marks, with a soft, wavy pattern that suggests tension and layering, creating a tactile, uneven surface in grayscale.",
+    "A knitted texture appears as a mosaic of interlaced, irregularly shaped patterns, with varying depths and angles, creating a three-dimensional illusion of raised and recessed fibers. The surface has a fine, non-uniform pattern with high contrast between light and dark regions."
+  ],
+  "lacelike": [
+    "A lacelike texture appears as a series of fine, interwoven lines with varied angles and directions, creating a surface that looks like a network of tiny, closely packed ridges or grooves, with moderate contrast and density.",
+    "A lacelike texture appears as a network of fine, closely spaced, uneven lines with varying directions and angles, creating a natural, organic pattern that mimics the appearance of a woven fabric or a plant surface.",
+    "A lacelike texture appears as a series of fine, closely spaced lines with varied direction and intensity, creating a subtle, intricate pattern that mimics the appearance of natural cell structures.",
+    "A lacelike texture appears as a series of closely spaced, irregularly distributed marks with varying angles and depths, creating a subtle, organic pattern that resembles a woven fabric or a natural surface like bark.",
+    "A lacelike texture appears as a series of fine, interlocking patterns with varying widths and depths, creating a three-dimensional surface that resembles the texture of natural leather or bark. The patterns are evenly distributed, with subtle variations in orientation and density, giving the surface a soft, uneven appearance.",
+    "A lacelike texture appears as a series of fine, uneven lines with varied orientations and densities, creating a mosaic-like pattern that resembles the surface of a plant or a natural rock."
+  ],
+  "lined": [
+    "The lined texture appears as a series of parallel, evenly spaced lines with consistent direction and slight variation in spacing, creating a rhythmic pattern that enhances the surface's visual structure.",
+    "A 'lined' texture in a grayscale close-up photo appears as a series of parallel, slightly staggered lines with varying widths, oriented uniformly, and arranged in a repetitive pattern, creating a structured, linear design with moderate contrast and density.",
+    "A 'lined' texture appears as a series of parallel, closely spaced lines with varying depth and angle, creating a structured, repetitive pattern that suggests a surface with intentional design or natural formation.",
+    "A 'lined' texture in a grayscale close-up photo appears as a series of parallel, alternating dark and light lines, with consistent spacing and direction, creating a repetitive, structured pattern that suggests a deliberate, geometric arrangement of marks.",
+    "A 'lined' texture appears as a series of parallel, linear marks with consistent spacing, varying in width and depth, creating a repetitive, directional pattern that suggests a surface with defined grooves or ridges.",
+    "A lined texture in a grayscale close-up photo appears as a series of parallel lines with varying widths, angles, and spacing, creating a structured yet organic pattern that suggests a surface with intentional or natural markings."
+  ],
+  "marbled": [
+    "The marbled texture appears as a intricate, irregular pattern of light and dark areas, with varying densities and contrasts, creating a sense of depth and movement.",
+    "A marbled texture appears as a complex, irregular pattern with alternating light and dark regions, varying in density and contrast, creating a sense of dynamic, layered complexity.",
+    "A marbled texture appears as a complex, irregular pattern with alternating light and dark regions, varying in density and contrast, creating a visually dynamic, heterogeneous surface.",
+    "A marbled texture appears as a complex, irregular pattern with alternating light and dark areas, varying in density and contrast, creating a visually dynamic, swirling, and layered appearance.",
+    "A marbled texture appears as a complex, irregular pattern with alternating light and dark areas, varying in density and contrast, creating a visually dynamic and heterogeneous surface.",
+    "A marbled texture appears as a irregular, heterogeneous pattern with alternating light and dark areas, varying in density and contrast, creating a visual effect reminiscent of a watercolor painting."
+  ],
+  "matted": [
+    "The matted texture appears as a layered, irregular pattern with varying shades of gray, forming a dense, overlapping network of marks that create a soft, uneven surface.",
+    "A matted texture appears as a dense, irregular pattern of light and dark bands, with varying intensity and orientation, creating a rough, uneven surface in a grayscale close-up.",
+    "A matted texture appears as a layered, uneven surface with contrasting light and dark regions, forming a rough, irregular pattern that suggests a textured, fibrous or fibrous-like surface.",
+    "A matted texture appears as a dense, irregular pattern of overlapping, uneven ridges with varying heights and depths, creating a visually complex and tactile surface.",
+    "A matted texture appears as a layered, uneven surface with irregular, overlapping marks, creating a rough, tactile appearance that varies in density and orientation, producing a visually complex, organic pattern.",
+    "A 'matted' texture appears as a rough, irregular pattern with varying shade gradients, characterized by dense, overlapping ridges that create a layered, uneven surface."
+  ],
+  "meshed": [
+    "A 'meshed' texture appears as a network of fine, interwoven lines in a grayscale image, with varying densities, directions, and contrast, creating a complex, overlapping pattern that mimics a woven fabric or a natural web.",
+    "A 'meshed' texture appears as a intricate, interwoven pattern of fine, alternating light and dark lines, creating a dynamic, overlapping lattice-like appearance with varying line widths and angles, suggesting a highly structured, layered surface.",
+    "A 'meshed' texture appears as a network of interlocking, fine, parallel lines in a grayscale image, with varying intensities and spacing, creating a sense of depth and interconnection.",
+    "A 'meshed' texture appears as a network of interconnected, overlapping lines with varied widths and depths, creating a three-dimensional, interlaced pattern that resembles a woven fabric. The lines are irregular in orientation, dense in density, and exhibit moderate contrast, giving the surface a subtle, textured appearance.",
+    "A 'meshed' texture appears as a network of interwoven lines, varying in density and spacing, with a consistent directional pattern, creating a layered, overlapping visual effect that suggests a woven or interconnected surface.",
+    "A 'meshed' texture appears as a dense, interlocking pattern of parallel lines or grooves, with varying widths and depths, creating a visually complex and tactile surface. The lines are evenly spaced, forming a grid-like structure that suggests a layered, woven appearance."
+  ],
+  "paisley": [
+    "The grayscale close-up reveals a subtle, intricate pattern with overlapping, diagonal bands that create a fragmented, mossy appearance, varying in density and contrast.",
+    "A grayscale close-up of a paisley texture reveals a intricate, interwoven pattern with varying shades of gray, featuring overlapping, asymmetrical motifs that radiate outward from a central point. The density is moderate, with distinct contrast between light and dark regions, creating a visually dynamic, layered effect.",
+    "A 'paisley' texture appears as a intricate, overlapping pattern of alternating light and dark bands, with fine, irregular lines that radiate outward from a central point, creating a sense of dynamic movement and layered depth in a grayscale close-up.",
+    "A grayscale close-up of a paisley texture reveals a intricate, repetitive pattern with varied densities and contrasts, characterized by interlacing, overlapping, and asymmetrical elements that create a dynamic, layered appearance.",
+    "A grayscale close-up of a paisley texture reveals a intricate, repetitive pattern with varying densities and contrasts, characterized by interwoven, angular bands that slope at different angles, creating a layered, dynamic visual effect.",
+    "A paisley texture in a grayscale close-up reveals a complex interplay of uniform, repeating patterns with varying density and contrast, creating a layered, intricate design that appears both organic and geometric."
+  ],
+  "perforated": [
+    "The texture appears as a series of irregular, uneven gaps with varying sizes and spacing, creating a fragmented, uneven surface pattern.",
+    "The texture appears as a series of irregular, uneven patterns with varying densities and contrast, creating a fractured, irregular surface that alternates between light and dark areas, giving it a rough, uneven appearance.",
+    "A perforated texture appears as a series of irregular, interlaced gaps and ridges in a grayscale close-up, with varying depths and angles, creating a complex, fragmented pattern that alternates between open and closed areas, resulting in a visually dynamic and uneven surface.",
+    "A perforated texture appears as a series of irregular, uneven holes or gaps on the surface, with varying sizes and densities, creating a fragmented, irregular pattern that contrasts sharply with the surrounding material.",
+    "The texture appears as a series of irregular, uneven ridges with varying widths and depths, creating a fragmented, uneven surface pattern.",
+    "A perforated texture appears as a pattern of alternating open and closed areas, with distinct directional gaps and varying densities, creating a visible lattice-like structure with high contrast and irregular spacing."
+  ],
+  "pitted": [
+    "A 'pitted' texture appears as a series of irregular, uneven depressions on a surface, varying in size and depth, arranged in a staggered pattern with alternating directions, creating a textured, uneven appearance.",
+    "The pitted texture appears as a series of irregular, uneven depressions with varying depths, arranged in a disordered pattern, oriented at random, and characterized by low contrast and high density.",
+    "The pitted texture appears as a series of irregular, uneven depressions on a surface, varying in size and depth, with a rough, irregular pattern that contrasts sharply with the surrounding uniform gray tones.",
+    "The pitted texture appears as a series of irregular, uneven depressions on the surface, varying in size and depth, arranged in a random pattern with moderate contrast and low density.",
+    "A 'pitted' texture appears as a series of irregular, shallow depressions on a surface, varying in size and depth, with a random orientation and dense clustering, creating a rough, uneven appearance.",
+    "The pitted texture appears as a grid of irregular, shallow depressions with varied depth and spacing, creating a rough, uneven surface appearance."
+  ],
+  "pleated": [
+    "The pleated texture appears as a series of alternating, overlapping folds with varying depths, creating a wavy, irregular pattern that transitions between light and dark areas, emphasizing the surface's layered, dynamic structure.",
+    "A 'pleated' texture appears as a series of alternating, overlapping folds in a grayscale close-up, with varying widths and depths, creating a corrugated, wave-like pattern that alternates between light and dark regions, reflecting a layered, irregular surface structure.",
+    "The pleated texture appears as a series of alternating, folded ridges and valleys, with uneven contrast and irregular spacing, creating a dynamic, undulating pattern.",
+    "A 'pleated' texture appears as a series of alternating, irregular folds in a grayscale close-up, with varying widths and depths, creating a directional pattern that alternates between light and dark regions, reflecting the surface's undulating, layered structure.",
+    "A 'pleated' texture appears as a series of alternating, irregular folds in a grayscale close-up, with varying depths and angles, creating a tactile, uneven surface pattern.",
+    "A 'pleated' texture appears as a series of alternating folds and ridges in a grayscale close-up, with varying densities and orientations, creating a wavy, layered appearance that alternates between high and low contrast."
+  ],
+  "polka-dotted": [
+    "The texture appears as a series of irregular, irregularly spaced dots with varying sizes, forming a random yet cohesive pattern that creates a distinctive, playful appearance.",
+    "A polka-dotted texture appears as a series of irregular, random dots with varying sizes and spacing, arranged in a loose, repetitive pattern, creating a soft, fragmented appearance with low contrast.",
+    "A polka-dotted texture appears as a series of irregular, evenly spaced dots with varying sizes, arranged in a random pattern, creating a light and dark contrast that suggests a surface with both subtle and pronounced irregularities.",
+    "A polka-dotted texture appears as a series of irregular, clustered dots with varying sizes, arranged in a random, unstructured pattern, creating a slight irregularity in the surface. The dots have low contrast, with gentle variations in density and spacing, giving the appearance of a speckled, uneven surface.",
+    "A polka-dotted texture appears as a series of irregular, irregularly spaced, light and dark spots, creating a pattern that is both chaotic and rhythmic, with varying sizes and orientations, resulting in a visually dynamic and layered surface appearance.",
+    "A 'polka-dotted' texture appears as a series of irregular, slightly varying black and white spots, arranged in a staggered, irregular pattern, with varying sizes and spacing, creating a sense of dynamic, organic irregularity."
+  ],
+  "porous": [
+    "The porous texture appears as a network of irregular, interwoven voids and solid areas, with varying depths and angles, creating a heterogeneous surface pattern.",
+    "The porous texture appears as a network of interconnected voids and irregularly spaced gaps, varying in size and spacing, creating a uneven, unevenly illuminated surface with a mosaic-like pattern.",
+    "The porous texture appears as a network of irregular, interlacing voids with varying sizes and orientations, creating a fragmented, uneven surface pattern.",
+    "The porous texture appears as a network of irregular, interconnected voids with varying sizes and densities, creating a fragmented, uneven surface pattern that contrasts sharply with the surrounding material.",
+    "The porous texture appears as a network of irregular, interlaced voids and gaps, with varying sizes and orientations, creating a mosaic-like pattern that contrasts sharply with the surrounding material.",
+    "The porous texture appears as a network of irregular, interwoven voids and fine grooves, varying in size and depth, creating a fragmented, uneven surface with high contrast and a mosaic-like pattern."
+  ],
+  "potholed": [
+    "The texture appears uneven and rugged, with irregular, overlapping ridges and valleys, creating a fragmented, mosaic-like pattern.",
+    "A 'potholed' texture appears as a series of irregular, uneven grooves with varying depths, oriented in a random, inconsistent pattern, and characterized by high contrast and low density.",
+    "A 'potholed' texture appears as a series of irregular, overlapping grooves with varying depths, uneven spacing, and directional alignment, creating a fragmented, uneven surface pattern.",
+    "A 'potholed' texture appears as a clustered pattern of irregular, uneven pits with varying depths, arranged in a zigzag or angular orientation, characterized by low contrast and high density.",
+    "A 'potholed' texture appears as a series of irregular, overlapping depressions with varying depths, arranged in a random, uneven pattern, creating a fragmented, rough surface with high contrast and low density.",
+    "A 'potholed' texture appears as a series of deep, irregular\u51f9\u9677 (concave) depressions with varying depths, irregular shapes, and uneven distribution, creating a fragmented, uneven surface with high contrast and localized irregularities."
+  ],
+  "scaly": [
+    "The surface exhibits a coarse, uneven texture with irregular, scale-like protrusions, varying in size and depth, creating a mosaic pattern of high-contrast, low-density marks.",
+    "A 'scaly' texture appears as a series of irregular, uneven ridges with varying depths and angles, creating a mosaic-like pattern that transitions between light and dark, emphasizing a rough, uneven surface with contrasting areas.",
+    "The surface exhibits a rough, uneven texture with irregular, scalpel-like ridges, varying in orientation and density, creating a mosaic-like pattern of high-contrast, low-contrast regions.",
+    "The surface exhibits a rough, uneven texture with irregular, scalloped marks, arranged in a random pattern, varying in size and depth, creating a coarse, uneven appearance.",
+    "A scaly texture appears as a mosaic of irregular, uneven ridges with varying heights, arranged in a staggered pattern, characterized by low contrast and high density, creating a rugged, uneven surface appearance.",
+    "The surface exhibits a mosaic of irregular, uneven textures with prominent scales, varying in size and orientation, creating a fragmented, uneven appearance."
+  ],
+  "smeared": [
+    "The texture appears as a soft, blended pattern with gradual transitions, creating a sense of cohesion and uniformity across the surface.",
+    "A smeared texture appears as a blurred, uneven pattern with varying intensities, oriented at an angle, and characterized by a loose, irregular distribution of marks that lose definition, creating a soft, hazy effect.",
+    "A smeared texture appears as a gradual, blended pattern with soft, uniform transitions, maintaining consistent density and contrast across the surface.",
+    "A smeared texture appears as a blurred, uneven pattern with varying shades of gray, irregularly distributed marks, and a consistent, soft gradient that suggests erosion or gradual surface changes.",
+    "A smeared texture appears as a gradual, blended pattern with uneven intensity, varying in density and contrast, creating a soft, irregular surface that suggests prior mechanical or chemical interaction.",
+    "A 'smeared' texture appears as a blurred, diffuse pattern with gradual changes in density and contrast, forming a soft, uneven surface with overlapping, irregular marks that suggest a rough, non-uniform texture."
+  ],
+  "spiralled": [
+    "A spiralled texture in a grayscale close-up appears as a series of interwoven, helical patterns with consistent direction and rotational symmetry, varying in density and contrast, creating a dynamic, winding visual effect.",
+    "A spiralled texture appears as a series of overlapping, interwoven spiral patterns with consistent direction and density, creating a dynamic, rhythmic visual rhythm that contrasts in intensity and depth.",
+    "A spiralled texture appears as a series of interwoven, helical lines that radiate from a central point, creating a sense of motion and direction. The pattern is consistent in orientation, with increasing density and contrast as it spirals outward, giving the surface a dynamic, rhythmic appearance.",
+    "A spiralled texture appears as a series of interwoven, overlapping spiral patterns, with consistent angular direction and density, creating a dynamic, winding appearance that alternates between tight and loose spirals, enhancing a sense of motion and depth.",
+    "A spiralled texture in a grayscale close-up appears as a series of concentric, interwoven spiral patterns with varying density, direction, and intensity, creating a dynamic, winding visual effect that transitions between sharp and blurred edges, emphasizing a sense of movement and organic growth.",
+    "A spiralled texture in a grayscale close-up photo appears as concentric, twisting patterns that radiate outward, with varying density and contrast, creating a dynamic, organic visual flow."
+  ],
+  "sprinkled": [
+    "The texture is characterized by scattered, faint marks with varying intensity, arranged in a random, irregular pattern, creating a subtle, almost ethereal surface appearance.",
+    "The texture appears as a mosaic of small, irregular light and dark areas, evenly distributed across the surface, with varying intensity and spacing, creating a subtle, uniform pattern.",
+    "The texture appears as a mosaic of small, irregularly spaced marks, creating a subtle, layered appearance with varying light and dark areas.",
+    "A 'sprinkled' texture appears as a pattern of small, irregular marks with varying sizes and directions, creating a heterogeneous surface that resembles a mosaic of light and dark areas, with low contrast and a loose, uneven distribution.",
+    "A 'sprinkled' texture appears as a sparse, irregular pattern of light and dark spots, with varying sizes and directions, creating a scattered, heterogeneous surface appearance.",
+    "A 'sprinkled' texture appears as a sparse, uneven pattern of light and dark spots, with varying sizes and orientations, creating a subtle, irregular surface appearance."
+  ],
+  "stained": [
+    "The stained texture appears as a mosaic of irregular, uneven patterns with varying shades of gray, creating a tactile, uneven surface that feels gritty or rough under the skin.",
+    "A stained texture appears as a mosaic of irregular, uneven marks with varying depths and directions, creating a rugged, uneven surface with high contrast and a mixed pattern of light and dark areas.",
+    "A stained texture appears as a mosaic of irregular, uneven marks with varying intensities, forming a complex, chaotic pattern that contrasts sharply with the background, creating a visually disruptive and dynamic surface appearance.",
+    "A stained texture appears as a mosaic of irregular, irregularly spaced, slightly varied tones, with a low contrast and a somewhat random orientation of the marks.",
+    "A stained texture appears as a mix of irregular, uneven patterns with varying levels of contrast, creating a rough, heterogeneous surface that mimics the appearance of a textured, aged material.",
+    "A stained texture appears as a mosaic of irregular, uneven marks with varying depths, a rough, heterogeneous surface, and a low contrast between light and dark areas."
+  ],
+  "stratified": [
+    "A stratified texture appears as a series of parallel, distinct layers with varying densities and contrasts, creating a layered, uneven surface appearance.",
+    "A stratified texture appears as a series of parallel, layered bands with varying densities and contrasts, forming a horizontal or vertical pattern that mimics the layers of a geological formation.",
+    "A stratified texture appears as a series of parallel, layered bands with varying depths and slight tilt, creating a sense of vertical relief and alternating light and dark sections.",
+    "A stratified texture appears as a series of parallel, layered patterns with varying heights, creating a layered, uneven surface appearance in a grayscale close-up.",
+    "A stratified texture appears as alternating layers of light and dark grays, with each layer varying in depth and orientation, creating a sense of depth and structural organization.",
+    "A stratified texture appears as a layered, vertical pattern with varying shades, reflecting different depths or surfaces, creating a sense of elevation and depth in the image."
+  ],
+  "striped": [
+    "The texture appears as a series of parallel, evenly spaced lines with alternating light and dark stripes, creating a rhythmic, repetitive pattern.",
+    "A 'striped' texture appears as alternating bands of light and dark, varying in width and spacing, with consistent direction and repetition, creating a linear, rhythmic pattern across the surface.",
+    "A 'striped' texture appears as alternating bands of light and dark across a surface, varying in width, spacing, and direction, creating a rhythmic, repetitive pattern that suggests movement or motion.",
+    "A 'striped' texture appears as alternating bands of light and dark, varying in width and spacing, with consistent direction and orientation, creating a visual pattern that suggests movement or rhythm.",
+    "A 'striped' texture in a grayscale close-up photo appears as a series of alternating light and dark bands, varying in width and spacing, with consistent direction and gradual change in intensity, creating a rhythmic, linear pattern.",
+    "A 'striped' texture appears as alternating dark and light bands, varying in width and spacing, with consistent orientation and density, creating a rhythmic, linear pattern that suggests a repetitive, directional surface feature."
+  ],
+  "studded": [
+    "The studded texture appears as a pattern of irregular, closely spaced bumps with varying heights, arranged in a random, uneven distribution, creating a rugged, uneven surface appearance.",
+    "A 'studded' texture appears as a series of irregular, sharp protrusions with varying sizes and orientations, creating a rugged, uneven surface pattern that contrasts sharply with the underlying background.",
+    "The studded texture appears as a pattern of irregular, uneven protrusions with varying sizes, oriented at an oblique angle, creating a rugged, uneven surface.",
+    "A 'studded' texture appears as a pattern of irregular, closely spaced, glossy bumps with varying sizes and orientations, creating a rough, uneven surface.",
+    "A 'studded' texture appears as a pattern of irregular, uneven protrusions with varying sizes and orientations, creating a rough, uneven surface. The marks are dense and contrasting, with some areas more pronounced than others.",
+    "A 'studded' texture appears as a mosaic of irregular, uneven bumps with varying sizes and directions, creating a rough, uneven surface with high contrast and alternating patterns of light and dark areas."
+  ],
+  "swirly": [
+    "A swirly texture appears as a series of overlapping, spiral-like patterns in a grayscale close-up, with varying densities and contrasts, creating a dynamic, organic visual effect.",
+    "A swirly texture appears as a complex, overlapping pattern of concentric, spiral-like marks in a grayscale close-up, with varying densities and orientations, creating a dynamic, swirling visual effect that transitions smoothly from light to dark.",
+    "A swirly texture appears as a series of overlapping, intertwined patterns with varying angles and intensities, creating a dynamic, chaotic visual effect that transitions smoothly from light to dark, with high contrast and a loose, organic arrangement.",
+    "A swirly texture appears as a series of interconnected, overlapping spiral patterns in a grayscale close-up, with varying widths, depths, and directions, creating a dynamic, organic flow that transitions smoothly from one spiral to another, enhancing the surface's visual complexity and depth.",
+    "A swirly texture appears as a series of overlapping, spiral-like patterns in a grayscale close-up, with varying density and contrast, creating a dynamic, organic appearance that evolves across the surface.",
+    "A swirly texture appears as a series of overlapping, intertwining lines with varying intensities, forming a dynamic, organic pattern that transitions smoothly from light to dark, creating a sense of movement and complexity."
+  ],
+  "veined": [
+    "A 'veined' texture appears as a network of parallel, alternating dark and light bands, with varying widths and spacing, creating a repetitive, directional pattern that suggests a layered or striated surface.",
+    "A 'veined' texture appears as a network of dark and light bands, alternating in direction and density, creating a pattern that resembles a series of interconnected channels or veins, with varying depths and widths.",
+    "A 'veined' texture appears as a network of fine, alternating light and dark bands, varying in width and depth, with a consistent, diagonal pattern, creating a sense of layered, irregular ridges.",
+    "A 'veined' texture appears as a network of parallel, linear patterns with alternating dark and light bands, creating a structured, repetitive pattern that resembles veins or fissures on a surface.",
+    "A 'veined' texture appears as a network of fine, parallel lines with varying depths and spacing, creating a pattern that seems to ripple or zigzag across the surface, with alternating light and dark bands that suggest underlying structural layers.",
+    "A 'veined' texture appears as a series of intersecting, wavy lines with varying depths and angles, creating a layered, irregular pattern that suggests underlying structure or natural formation."
+  ],
+  "waffled": [
+    "The 'waffled' texture appears as a series of irregular, uneven marks with varying densities and contrasts, forming a bumpy, uneven surface that mimics a waffle pattern but with irregular, non-uniform spacing and orientation.",
+    "A 'waffled' texture appears as a mosaic of irregular, unevenly spaced, low-contrast grays, with marks varying in direction and density, creating a tactile, fragmented surface.",
+    "A 'waffled' texture appears as a mosaic of small, irregularly spaced bumps with varying heights and angles, creating a surface that feels uneven and texturally rich, with a subtle interplay of light and shadow.",
+    "A 'waffled' texture appears as a subtle, irregular pattern with varying shades of gray, resembling a mosaic of small, uneven bumps. The marks are uneven, slightly irregular, and arranged in a haphazard, non-uniform manner, creating a textured, almost mosaic-like appearance.",
+    "A 'waffled' texture appears as a series of irregular, bumpy patterns with varying heights and depths, arranged in a random, overlapping pattern, creating a rough, uneven surface that mimics the appearance of a waffle grid but with irregular, non-uniform variations.",
+    "A 'waffled' texture appears as a series of small, irregular bumps with a rough, uneven surface, varying in size and spacing, creating a pattern that mimics the texture of waffles. The density is moderate, with a high contrast between light and dark areas, giving the surface a rugged, mosaic-like appearance."
+  ],
+  "woven": [
+    "The woven texture appears as a layered, interlaced pattern with varying densities and angles, creating a dynamic, organic appearance in grayscale.",
+    "A woven texture appears as a layered, interlaced pattern with alternating light and dark bands, varying in width and depth, creating a sense of rhythmic motion and density.",
+    "A woven texture appears as a complex interlacing pattern of light and shadow, with varying marks that are subtly aligned and densely packed, creating a rhythmic, repetitive visual rhythm.",
+    "A woven texture appears as a layered, interlacing pattern with varying depths and angles, creating a sense of movement and cohesion. The marks are closely packed, alternating in direction and intensity, giving the surface a tactile, irregular yet organized appearance.",
+    "A woven texture in a grayscale close-up appears as a complex interplay of fine, irregular lines that vary in direction and density, creating a tactile, overlapping pattern with subtle contrasts and a dynamic, layered appearance.",
+    "A woven texture appears as a complex interplay of fine, repeating lines in a gray-scale gradient, with varying line widths, angles, and spacing, creating a sense of layered, overlapping patterns."
+  ],
+  "wrinkled": [
+    "The texture appears as a series of irregular, uneven lines with varying depths and angles, creating a rough, uneven surface that resembles the ridges of a worn material.",
+    "A 'wrinkled' texture appears as a series of irregular, uneven, and closely spaced linear patterns with varying angles and directions, creating a fine, layered appearance that suggests a flexible or porous surface.",
+    "A 'wrinkled' texture appears as a series of fine, uneven lines with irregular shapes, varying in direction and spacing, creating a chaotic yet organized pattern that mimics the appearance of a folded or pleated surface.",
+    "A 'wrinkled' texture appears as a series of irregular, uneven patterns with alternating high and low areas, forming a chaotic, uneven surface resembling folded or creased paper, with varying depths and orientations, creating a rugged, tactile appearance.",
+    "A 'wrinkled' texture appears as a series of irregular, wave-like patterns with varying depths and directions, creating a disrupted, uneven surface appearance in a grayscale close-up.",
+    "A 'wrinkled' texture appears as a series of small, irregular grooves with varying depths, arranged in a disordered pattern, creating a rough, uneven surface with high contrast and low density."
+  ],
+  "zigzagged": [
+    "A zigzagged texture appears as a series of alternating parallel lines with varying lengths, creating a repetitive, directional pattern that contrasts sharply with the surrounding area, giving it a rhythmic, almost rhythmic visual flow.",
+    "A zigzagged texture appears as a series of alternating, diagonal lines with varying lengths and directions, creating a repetitive, rhythmic pattern that suggests movement or deformation. The lines are evenly spaced, with moderate contrast and density, giving the surface a dynamic, flowing appearance.",
+    "A zigzagged texture appears as a series of alternating, closely spaced ridges and valleys, creating a rough, irregular pattern with consistent direction and density, forming a repetitive, diagonal arrangement that suggests a textured surface with defined, contrasting lines.",
+    "A zigzagged texture appears as a series of alternating, parallel lines with varying thickness, creating a wavy, undulating pattern that alternates direction and intensity, giving it a dynamic, rhythmic appearance.",
+    "A zigzagged texture appears as a series of alternating, diagonal lines with varying angles and directions, creating a wavy, irregular pattern that alternates between high and low contrast. The lines are closely spaced, forming a repetitive, directional motif that suggests movement or motion.",
+    "A zigzagged texture appears as a series of alternating parallel lines with varying heights, creating a wave-like pattern that alternates direction, resulting in a dynamic, rhythmic visual effect with high contrast and uneven density."
+  ]
+}

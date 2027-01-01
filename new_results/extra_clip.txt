@@ -1,0 +1,6 @@
+CLIP ViT-B/32 | dataset | prompts | results (%)
+neu | one prompt | acc 29.3 | two-way 56.0 | P@50 13.3
+neu | ensemble of 6 | acc 28.3 | two-way 52.7 | P@50 12.3
+second | one prompt | acc 7.6 | two-way 43.4 | P@50 12.0
+second | ensemble of 6 | acc 10.2 | two-way 39.6 | P@50 12.0
+finished

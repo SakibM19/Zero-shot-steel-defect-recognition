@@ -1,0 +1,181 @@
+ZERO-SHOT ACCURACY: target | text | normalisation
+neu | gemma3:1b | source_only                                   21.1   generations sd  5.3   seeds sd  2.3
+neu | gemma3:1b | transductive                                  27.7   generations sd  6.0   seeds sd  3.5
+neu | gemma3:1b | subset_12                                     24.2   generations sd  5.6   seeds sd  3.7
+neu | gemma3:1b | subset_30                                     27.2   generations sd  5.7   seeds sd  4.3
+neu | gemma3:1b | subset_60                                     26.9   generations sd  5.6   seeds sd  3.2
+neu | gemma3:1b | subset_150                                    27.8   generations sd  6.1   seeds sd  3.5
+neu | qwen3:1.7b | source_only                                  22.6   generations sd  2.5   seeds sd  2.8
+neu | qwen3:1.7b | transductive                                 16.7   generations sd  0.5   seeds sd  1.9
+neu | qwen3:1.7b | subset_12                                    15.3   generations sd  0.3   seeds sd  2.5
+neu | qwen3:1.7b | subset_30                                    16.8   generations sd  0.5   seeds sd  1.6
+neu | qwen3:1.7b | subset_60                                    16.4   generations sd  0.5   seeds sd  1.7
+neu | qwen3:1.7b | subset_150                                   16.6   generations sd  0.5   seeds sd  2.0
+neu | llama3.2:3b | source_only                                 33.8   generations sd  1.6   seeds sd  2.2
+neu | llama3.2:3b | transductive                                31.1   generations sd  1.9   seeds sd  2.2
+neu | llama3.2:3b | subset_12                                   29.6   generations sd  2.1   seeds sd  3.0
+neu | llama3.2:3b | subset_30                                   30.7   generations sd  2.1   seeds sd  2.4
+neu | llama3.2:3b | subset_60                                   29.7   generations sd  1.9   seeds sd  2.4
+neu | llama3.2:3b | subset_150                                  31.3   generations sd  1.7   seeds sd  2.3
+neu | gemma3:4b | source_only                                   27.7   generations sd  4.2   seeds sd  1.9
+neu | gemma3:4b | transductive                                  17.3   generations sd  1.5   seeds sd  1.5
+neu | gemma3:4b | subset_12                                     16.9   generations sd  1.7   seeds sd  3.5
+neu | gemma3:4b | subset_30                                     17.8   generations sd  2.0   seeds sd  3.5
+neu | gemma3:4b | subset_60                                     17.6   generations sd  1.7   seeds sd  1.7
+neu | gemma3:4b | subset_150                                    17.5   generations sd  1.4   seeds sd  2.1
+neu | qwen3:4b-instruct | source_only                           23.2   generations sd  1.8   seeds sd  1.3
+neu | qwen3:4b-instruct | transductive                          32.5   generations sd  2.0   seeds sd  2.4
+neu | qwen3:4b-instruct | subset_12                             28.4   generations sd  2.5   seeds sd  3.1
+neu | qwen3:4b-instruct | subset_30                             31.8   generations sd  2.3   seeds sd  2.4
+neu | qwen3:4b-instruct | subset_60                             31.7   generations sd  1.9   seeds sd  2.8
+neu | qwen3:4b-instruct | subset_150                            31.7   generations sd  2.0   seeds sd  2.5
+neu | pooled | source_only                                      34.6   generations sd  1.4   seeds sd  1.3
+neu | pooled | transductive                                     31.2   generations sd  1.8   seeds sd  2.6
+neu | pooled | subset_12                                        27.7   generations sd  1.5   seeds sd  3.8
+neu | pooled | subset_30                                        29.7   generations sd  1.6   seeds sd  3.3
+neu | pooled | subset_60                                        30.3   generations sd  1.5   seeds sd  2.5
+neu | pooled | subset_150                                       31.2   generations sd  1.7   seeds sd  2.9
+second | gemma3:1b | source_only                                13.3   generations sd  1.2   seeds sd  2.4
+second | gemma3:1b | transductive                               12.7   generations sd  2.0   seeds sd  1.4
+second | gemma3:1b | subset_12                                  11.3   generations sd  1.2   seeds sd  1.3
+second | gemma3:1b | subset_30                                  12.5   generations sd  1.5   seeds sd  1.4
+second | gemma3:1b | subset_60                                  12.8   generations sd  2.0   seeds sd  1.7
+second | gemma3:1b | subset_150                                 12.9   generations sd  2.3   seeds sd  1.5
+second | qwen3:1.7b | source_only                               13.1   generations sd  1.8   seeds sd  1.7
+second | qwen3:1.7b | transductive                              11.7   generations sd  0.9   seeds sd  0.8
+second | qwen3:1.7b | subset_12                                 11.7   generations sd  0.5   seeds sd  1.6
+second | qwen3:1.7b | subset_30                                 11.5   generations sd  0.6   seeds sd  1.1
+second | qwen3:1.7b | subset_60                                 11.3   generations sd  0.8   seeds sd  0.8
+second | qwen3:1.7b | subset_150                                11.8   generations sd  0.9   seeds sd  0.9
+second | llama3.2:3b | source_only                              13.9   generations sd  0.9   seeds sd  2.1
+second | llama3.2:3b | transductive                             11.3   generations sd  2.3   seeds sd  0.8
+second | llama3.2:3b | subset_12                                12.1   generations sd  2.3   seeds sd  1.2
+second | llama3.2:3b | subset_30                                11.3   generations sd  2.1   seeds sd  1.1
+second | llama3.2:3b | subset_60                                11.0   generations sd  2.2   seeds sd  1.0
+second | llama3.2:3b | subset_150                               11.5   generations sd  2.2   seeds sd  0.9
+second | gemma3:4b | source_only                                14.7   generations sd  0.6   seeds sd  0.4
+second | gemma3:4b | transductive                               10.1   generations sd  1.3   seeds sd  1.5
+second | gemma3:4b | subset_12                                   9.6   generations sd  1.0   seeds sd  1.6
+second | gemma3:4b | subset_30                                  10.0   generations sd  1.4   seeds sd  2.0
+second | gemma3:4b | subset_60                                  10.1   generations sd  1.3   seeds sd  1.8
+second | gemma3:4b | subset_150                                 10.1   generations sd  1.3   seeds sd  1.6
+second | qwen3:4b-instruct | source_only                        10.4   generations sd  2.3   seeds sd  1.4
+second | qwen3:4b-instruct | transductive                       15.3   generations sd  1.8   seeds sd  1.1
+second | qwen3:4b-instruct | subset_12                          14.9   generations sd  1.7   seeds sd  2.3
+second | qwen3:4b-instruct | subset_30                          15.4   generations sd  2.0   seeds sd  1.9
+second | qwen3:4b-instruct | subset_60                          15.3   generations sd  1.9   seeds sd  0.9
+second | qwen3:4b-instruct | subset_150                         15.1   generations sd  1.8   seeds sd  0.9
+second | pooled | source_only                                   13.0   generations sd  2.2   seeds sd  1.2
+second | pooled | transductive                                  10.9   generations sd  0.9   seeds sd  0.8
+second | pooled | subset_12                                     10.7   generations sd  0.7   seeds sd  1.4
+second | pooled | subset_30                                     10.7   generations sd  0.9   seeds sd  1.1
+second | pooled | subset_60                                     10.6   generations sd  1.0   seeds sd  1.2
+second | pooled | subset_150                                    11.2   generations sd  1.0   seeds sd  1.1
+
+PRECISION@50: target | text | normalisation
+neu | gemma3:1b | source_only                                   23.9   generations sd  7.6   seeds sd  4.4
+neu | gemma3:1b | transductive                                  21.9   generations sd  6.1   seeds sd  3.0
+neu | gemma3:1b | subset_12                                     21.1   generations sd  6.5   seeds sd  4.2
+neu | gemma3:1b | subset_30                                     22.1   generations sd  5.0   seeds sd  4.8
+neu | gemma3:1b | subset_60                                     22.2   generations sd  6.3   seeds sd  3.7
+neu | gemma3:1b | subset_150                                    21.8   generations sd  6.1   seeds sd  3.2
+neu | qwen3:1.7b | source_only                                  15.1   generations sd  3.5   seeds sd  6.7
+neu | qwen3:1.7b | transductive                                 16.5   generations sd  1.9   seeds sd  3.3
+neu | qwen3:1.7b | subset_12                                    14.9   generations sd  1.9   seeds sd  3.9
+neu | qwen3:1.7b | subset_30                                    17.9   generations sd  2.0   seeds sd  3.3
+neu | qwen3:1.7b | subset_60                                    15.4   generations sd  1.6   seeds sd  3.8
+neu | qwen3:1.7b | subset_150                                   16.5   generations sd  1.9   seeds sd  3.0
+neu | llama3.2:3b | source_only                                 20.7   generations sd  2.9   seeds sd  3.3
+neu | llama3.2:3b | transductive                                25.7   generations sd  2.0   seeds sd  1.9
+neu | llama3.2:3b | subset_12                                   26.6   generations sd  1.7   seeds sd  3.1
+neu | llama3.2:3b | subset_30                                   27.2   generations sd  1.9   seeds sd  4.3
+neu | llama3.2:3b | subset_60                                   24.9   generations sd  1.8   seeds sd  3.1
+neu | llama3.2:3b | subset_150                                  25.4   generations sd  2.2   seeds sd  1.8
+neu | gemma3:4b | source_only                                   23.8   generations sd  4.7   seeds sd  3.4
+neu | gemma3:4b | transductive                                  11.9   generations sd  2.6   seeds sd  2.4
+neu | gemma3:4b | subset_12                                     11.2   generations sd  3.2   seeds sd  2.7
+neu | gemma3:4b | subset_30                                     12.2   generations sd  2.9   seeds sd  4.3
+neu | gemma3:4b | subset_60                                     12.6   generations sd  2.7   seeds sd  2.7
+neu | gemma3:4b | subset_150                                    11.8   generations sd  2.9   seeds sd  3.1
+neu | qwen3:4b-instruct | source_only                           32.4   generations sd  4.8   seeds sd  5.5
+neu | qwen3:4b-instruct | transductive                          30.7   generations sd  4.1   seeds sd  3.0
+neu | qwen3:4b-instruct | subset_12                             29.9   generations sd  4.3   seeds sd  5.1
+neu | qwen3:4b-instruct | subset_30                             30.9   generations sd  4.1   seeds sd  4.4
+neu | qwen3:4b-instruct | subset_60                             30.3   generations sd  4.1   seeds sd  3.3
+neu | qwen3:4b-instruct | subset_150                            31.4   generations sd  4.1   seeds sd  3.3
+neu | pooled | source_only                                      31.1   generations sd  3.2   seeds sd  5.3
+neu | pooled | transductive                                     24.0   generations sd  0.9   seeds sd  2.8
+neu | pooled | subset_12                                        22.6   generations sd  1.5   seeds sd  2.4
+neu | pooled | subset_30                                        24.6   generations sd  1.0   seeds sd  6.7
+neu | pooled | subset_60                                        24.0   generations sd  1.0   seeds sd  3.4
+neu | pooled | subset_150                                       23.9   generations sd  1.1   seeds sd  3.5
+second | gemma3:1b | source_only                                14.2   generations sd  1.9   seeds sd  2.2
+second | gemma3:1b | transductive                               15.9   generations sd  2.3   seeds sd  1.5
+second | gemma3:1b | subset_12                                  14.2   generations sd  2.4   seeds sd  2.7
+second | gemma3:1b | subset_30                                  15.0   generations sd  1.7   seeds sd  1.8
+second | gemma3:1b | subset_60                                  15.9   generations sd  2.4   seeds sd  2.0
+second | gemma3:1b | subset_150                                 16.1   generations sd  2.3   seeds sd  1.6
+second | qwen3:1.7b | source_only                               17.0   generations sd  1.5   seeds sd  2.2
+second | qwen3:1.7b | transductive                              15.3   generations sd  1.4   seeds sd  2.0
+second | qwen3:1.7b | subset_12                                 14.9   generations sd  1.3   seeds sd  1.7
+second | qwen3:1.7b | subset_30                                 14.3   generations sd  1.3   seeds sd  1.3
+second | qwen3:1.7b | subset_60                                 15.3   generations sd  1.5   seeds sd  1.9
+second | qwen3:1.7b | subset_150                                15.4   generations sd  1.4   seeds sd  1.9
+second | llama3.2:3b | source_only                              14.1   generations sd  3.2   seeds sd  2.9
+second | llama3.2:3b | transductive                             11.2   generations sd  3.2   seeds sd  1.8
+second | llama3.2:3b | subset_12                                10.1   generations sd  3.3   seeds sd  2.4
+second | llama3.2:3b | subset_30                                10.5   generations sd  3.2   seeds sd  1.5
+second | llama3.2:3b | subset_60                                10.7   generations sd  3.2   seeds sd  1.4
+second | llama3.2:3b | subset_150                               11.3   generations sd  2.9   seeds sd  1.8
+second | gemma3:4b | source_only                                16.5   generations sd  1.2   seeds sd  3.2
+second | gemma3:4b | transductive                               16.9   generations sd  1.5   seeds sd  1.9
+second | gemma3:4b | subset_12                                  15.7   generations sd  1.3   seeds sd  1.9
+second | gemma3:4b | subset_30                                  15.9   generations sd  1.1   seeds sd  1.4
+second | gemma3:4b | subset_60                                  16.6   generations sd  1.5   seeds sd  1.6
+second | gemma3:4b | subset_150                                 16.7   generations sd  1.4   seeds sd  1.4
+second | qwen3:4b-instruct | source_only                        20.1   generations sd  1.1   seeds sd  3.4
+second | qwen3:4b-instruct | transductive                       19.3   generations sd  2.4   seeds sd  2.2
+second | qwen3:4b-instruct | subset_12                          21.0   generations sd  1.7   seeds sd  3.0
+second | qwen3:4b-instruct | subset_30                          19.3   generations sd  2.1   seeds sd  2.3
+second | qwen3:4b-instruct | subset_60                          18.8   generations sd  2.8   seeds sd  2.0
+second | qwen3:4b-instruct | subset_150                         19.7   generations sd  2.3   seeds sd  2.0
+second | pooled | source_only                                   19.3   generations sd  1.0   seeds sd  2.7
+second | pooled | transductive                                  15.4   generations sd  0.9   seeds sd  2.6
+second | pooled | subset_12                                     13.7   generations sd  0.7   seeds sd  2.7
+second | pooled | subset_30                                     14.1   generations sd  0.7   seeds sd  2.4
+second | pooled | subset_60                                     14.8   generations sd  0.9   seeds sd  3.1
+second | pooled | subset_150                                    15.5   generations sd  0.7   seeds sd  2.7
+
+FEW-SHOT: target | text | images per class | method
+neu | (no text) | 1 | image_prototype                           76.9   generations sd  0.0   seeds sd  3.9
+neu | gemma3:1b | 1 | image_plus_text                           45.8   generations sd  3.0   seeds sd  6.5
+neu | (no text) | 1 | linear_probe                              82.7   generations sd  0.0   seeds sd  4.9
+neu | (no text) | 5 | image_prototype                           91.0   generations sd  0.0   seeds sd  1.9
+neu | gemma3:1b | 5 | image_plus_text                           58.7   generations sd  1.7   seeds sd  4.1
+neu | (no text) | 5 | linear_probe                              94.4   generations sd  0.0   seeds sd  1.8
+neu | qwen3:1.7b | 1 | image_plus_text                          50.7   generations sd  2.4   seeds sd 10.8
+neu | qwen3:1.7b | 5 | image_plus_text                          63.3   generations sd  2.3   seeds sd  4.6
+neu | llama3.2:3b | 1 | image_plus_text                         51.1   generations sd  2.4   seeds sd  7.1
+neu | llama3.2:3b | 5 | image_plus_text                         62.7   generations sd  2.1   seeds sd  3.9
+neu | gemma3:4b | 1 | image_plus_text                           46.3   generations sd  2.7   seeds sd  6.9
+neu | gemma3:4b | 5 | image_plus_text                           59.7   generations sd  1.8   seeds sd  3.9
+neu | qwen3:4b-instruct | 1 | image_plus_text                   56.4   generations sd  2.6   seeds sd 11.7
+neu | qwen3:4b-instruct | 5 | image_plus_text                   68.1   generations sd  2.0   seeds sd  6.3
+neu | pooled | 1 | image_plus_text                              53.5   generations sd  0.9   seeds sd  8.0
+neu | pooled | 5 | image_plus_text                              64.6   generations sd  1.0   seeds sd  5.1
+second | (no text) | 1 | image_prototype                        68.7   generations sd  0.0   seeds sd  7.8
+second | gemma3:1b | 1 | image_plus_text                        49.3   generations sd  3.2   seeds sd  9.1
+second | (no text) | 1 | linear_probe                           72.5   generations sd  0.0   seeds sd  8.2
+second | (no text) | 5 | image_prototype                        88.3   generations sd  0.0   seeds sd  1.5
+second | gemma3:1b | 5 | image_plus_text                        63.4   generations sd  5.9   seeds sd  6.0
+second | (no text) | 5 | linear_probe                           89.4   generations sd  0.0   seeds sd  1.7
+second | qwen3:1.7b | 1 | image_plus_text                       46.7   generations sd  3.2   seeds sd  8.0
+second | qwen3:1.7b | 5 | image_plus_text                       60.1   generations sd  2.4   seeds sd  7.1
+second | llama3.2:3b | 1 | image_plus_text                      42.5   generations sd  3.3   seeds sd  7.3
+second | llama3.2:3b | 5 | image_plus_text                      57.3   generations sd  3.4   seeds sd  5.9
+second | gemma3:4b | 1 | image_plus_text                        50.2   generations sd  1.5   seeds sd 10.0
+second | gemma3:4b | 5 | image_plus_text                        58.3   generations sd  1.1   seeds sd  8.6
+second | qwen3:4b-instruct | 1 | image_plus_text                49.0   generations sd  2.1   seeds sd  8.0
+second | qwen3:4b-instruct | 5 | image_plus_text                66.1   generations sd  2.3   seeds sd  4.6
+second | pooled | 1 | image_plus_text                           48.3   generations sd  0.8   seeds sd  8.6
+second | pooled | 5 | image_plus_text                           63.4   generations sd  1.6   seeds sd  7.6

@@ -1,0 +1,111 @@
+NEU 1800 images | second dataset classes: ['finishing roll printing', 'iron sheet ash', 'oxide scale of plate system', 'oxide scale of temperature system', 'red iron sheet', 'slag inclusion', 'surface scratch']  [QUICK RUN, not for the paper]
+figure saved: new_results\samples.png
+
+CLIP: target | text | accuracy | P@50 (sd across description sets)
+neu | one prompt | 29.3 | 13.3
+neu | gemma3:1b | 21.8 | 30.0  (sd 0.0, 1 sets)
+neu | qwen3:1.7b | 27.5 | 19.7  (sd 0.0, 1 sets)
+neu | llama3.2:3b | 24.3 | 16.0  (sd 0.0, 1 sets)
+neu | gemma3:4b | 15.4 | 12.3  (sd 0.0, 1 sets)
+neu | qwen3:4b-instruct | 21.4 | 17.3  (sd 0.0, 1 sets)
+neu | pooled | 26.6 | 18.7  (sd 0.0, 1 sets)
+second | one prompt | 7.6 | 12.0
+second | gemma3:1b | 9.1 | 13.7  (sd 0.0, 1 sets)
+second | qwen3:1.7b | 16.8 | 9.4  (sd 0.0, 1 sets)
+second | llama3.2:3b | 19.6 | 13.7  (sd 0.0, 1 sets)
+second | gemma3:4b | 16.5 | 14.9  (sd 0.0, 1 sets)
+second | qwen3:4b-instruct | 13.3 | 16.6  (sd 0.0, 1 sets)
+second | pooled | 20.6 | 14.6  (sd 0.0, 1 sets)
+
+X-SDD, names-only LLM text vs your text (texture text and seeds identical; first set)
+texture source | defect text | acc no-statistics | P@50 | acc with statistics
+gemma3:1b | LLM | 10.1 +- 0.0 | 12.0 | 9.6
+gemma3:1b | yours | 32.5 +- 0.0 | 26.0 | 33.3
+qwen3:1.7b | LLM | 16.5 +- 0.0 | 12.6 | 12.4
+qwen3:1.7b | yours | 39.0 +- 0.0 | 30.0 | 41.2
+llama3.2:3b | LLM | 15.7 +- 0.0 | 24.9 | 17.3
+llama3.2:3b | yours | 40.7 +- 0.0 | 28.9 | 45.2
+gemma3:4b | LLM | 14.7 +- 0.0 | 12.0 | 11.5
+gemma3:4b | yours | 41.4 +- 0.0 | 26.0 | 30.8
+qwen3:4b-instruct | LLM | 9.3 +- 0.0 | 13.4 | 12.9
+qwen3:4b-instruct | yours | 47.2 +- 0.0 | 33.1 | 26.3
+pooled | LLM | 13.4 +- 0.0 | 25.7 | 11.1
+pooled | yours | 43.6 +- 0.0 | 29.4 | 40.6
+
+TEXT WEIGHT SWEEP (accuracy, %): target | text | images per class | weight 0.0 to 1.0
+neu | gemma3:1b | 1 | 81.9 81.2 79.0 72.6 60.3 41.6 31.9 23.7 17.4 13.3 10.6
+neu | gemma3:1b | 5 | 90.0 89.5 88.7 84.4 71.7 55.9 39.7 25.7 18.2 13.7 10.6
+neu | qwen3:1.7b | 1 | 81.9 84.4 85.3 84.9 80.6 59.3 44.0 39.0 32.6 28.0 24.6
+neu | qwen3:1.7b | 5 | 90.0 90.5 90.6 87.9 76.4 59.8 48.4 42.0 34.9 28.9 24.5
+neu | llama3.2:3b | 1 | 81.9 84.3 85.0 83.3 74.4 49.6 37.0 34.5 33.7 33.3 32.8
+neu | llama3.2:3b | 5 | 90.0 90.1 89.8 87.1 76.0 55.6 42.0 37.6 35.7 34.1 32.8
+neu | gemma3:4b | 1 | 81.9 83.9 84.9 83.4 72.6 50.2 43.6 38.4 34.8 31.1 27.6
+neu | gemma3:4b | 5 | 90.0 90.4 90.5 88.7 77.5 57.9 52.0 45.4 40.1 33.2 27.6
+neu | qwen3:4b-instruct | 1 | 81.9 83.8 85.1 84.4 81.6 59.7 44.4 39.5 32.6 26.8 23.2
+neu | qwen3:4b-instruct | 5 | 90.0 90.6 90.6 88.6 78.2 57.7 49.8 44.1 34.9 28.0 23.1
+neu | pooled | 1 | 81.9 84.2 85.5 84.9 79.6 58.7 46.8 42.7 39.3 37.2 35.0
+neu | pooled | 5 | 90.0 90.5 90.6 88.7 78.8 60.5 52.7 46.6 41.5 38.3 34.9
+second | gemma3:1b | 1 | 71.5 71.0 69.8 66.1 59.8 51.9 38.6 22.3 18.6 14.3 10.2
+second | gemma3:1b | 5 | 89.4 89.7 89.5 89.3 86.3 64.5 46.0 31.1 22.2 15.2 10.1
+second | qwen3:1.7b | 1 | 71.5 71.2 69.9 67.4 62.2 46.0 35.1 26.9 21.2 19.1 16.5
+second | qwen3:1.7b | 5 | 89.4 89.7 89.1 87.8 82.8 72.5 50.9 40.3 27.7 20.0 16.5
+second | llama3.2:3b | 1 | 71.5 71.8 71.1 67.8 61.4 44.3 35.8 27.6 22.5 18.0 15.7
+second | llama3.2:3b | 5 | 89.4 89.8 89.6 89.0 85.3 71.2 49.0 34.3 26.4 20.8 16.0
+second | gemma3:4b | 1 | 71.5 72.9 74.7 77.5 79.0 70.8 31.5 16.1 15.3 15.2 14.7
+second | gemma3:4b | 5 | 89.4 90.3 90.6 90.6 88.5 67.2 31.5 16.8 15.5 15.1 14.7
+second | qwen3:4b-instruct | 1 | 71.5 71.8 72.4 71.5 65.6 51.3 31.0 21.1 14.6 11.1 9.3
+second | qwen3:4b-instruct | 5 | 89.4 89.2 88.9 87.2 84.7 72.9 47.8 27.7 17.2 11.9 9.4
+second | pooled | 1 | 71.5 71.3 71.2 70.4 65.1 55.0 33.6 22.1 17.1 14.6 13.3
+second | pooled | 5 | 89.4 90.0 90.0 89.3 87.2 74.2 42.9 25.2 19.1 15.5 13.5
+
+CLASSIFIER ON HEAD OUTPUTS: target | text | images per class | start | accuracy
+neu | gemma3:1b | 1 | from text | 75.6
+neu | gemma3:1b | 1 | from zero | 74.7
+neu | gemma3:1b | 5 | from text | 91.4
+neu | gemma3:1b | 5 | from zero | 89.3
+neu | qwen3:1.7b | 1 | from text | 74.7
+neu | qwen3:1.7b | 1 | from zero | 70.7
+neu | qwen3:1.7b | 5 | from text | 88.7
+neu | qwen3:1.7b | 5 | from zero | 89.2
+neu | llama3.2:3b | 1 | from text | 64.9
+neu | llama3.2:3b | 1 | from zero | 72.4
+neu | llama3.2:3b | 5 | from text | 87.2
+neu | llama3.2:3b | 5 | from zero | 89.0
+neu | gemma3:4b | 1 | from text | 60.1
+neu | gemma3:4b | 1 | from zero | 75.8
+neu | gemma3:4b | 5 | from text | 88.9
+neu | gemma3:4b | 5 | from zero | 90.3
+neu | qwen3:4b-instruct | 1 | from text | 73.0
+neu | qwen3:4b-instruct | 1 | from zero | 65.2
+neu | qwen3:4b-instruct | 5 | from text | 88.8
+neu | qwen3:4b-instruct | 5 | from zero | 90.9
+neu | pooled | 1 | from text | 58.9
+neu | pooled | 1 | from zero | 79.9
+neu | pooled | 5 | from text | 89.7
+neu | pooled | 5 | from zero | 90.9
+second | gemma3:1b | 1 | from text | 57.9
+second | gemma3:1b | 1 | from zero | 65.1
+second | gemma3:1b | 5 | from text | 86.9
+second | gemma3:1b | 5 | from zero | 88.6
+second | qwen3:1.7b | 1 | from text | 63.2
+second | qwen3:1.7b | 1 | from zero | 57.8
+second | qwen3:1.7b | 5 | from text | 86.0
+second | qwen3:1.7b | 5 | from zero | 85.3
+second | llama3.2:3b | 1 | from text | 66.4
+second | llama3.2:3b | 1 | from zero | 63.9
+second | llama3.2:3b | 5 | from text | 85.1
+second | llama3.2:3b | 5 | from zero | 85.7
+second | gemma3:4b | 1 | from text | 57.4
+second | gemma3:4b | 1 | from zero | 59.1
+second | gemma3:4b | 5 | from text | 86.0
+second | gemma3:4b | 5 | from zero | 85.1
+second | qwen3:4b-instruct | 1 | from text | 66.1
+second | qwen3:4b-instruct | 1 | from zero | 64.7
+second | qwen3:4b-instruct | 5 | from text | 87.2
+second | qwen3:4b-instruct | 5 | from zero | 85.7
+second | pooled | 1 | from text | 61.1
+second | pooled | 1 | from zero | 54.7
+second | pooled | 5 | from text | 85.1
+second | pooled | 5 | from zero | 86.1
+
+finished
