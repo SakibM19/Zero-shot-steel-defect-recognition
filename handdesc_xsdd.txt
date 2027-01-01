@@ -1,0 +1,45 @@
+# Drafted by Claude (an AI) from screenshots of sample images in each class folder, 2026-12-27.
+# NOT hand-written by the authors: the paper must say so. Check every line against the images
+# before running the test, and do not edit the file after seeing results.
+
+[finishing roll printing]
+A long narrow groove running diagonally or nearly vertically across a smooth grey surface.
+The mark has a thin dark core with a soft pale edge along one side, giving a slight raised or dented look.
+It is spindle shaped, thicker in the middle and tapering at both ends, sometimes broken into short segments.
+Usually only one such mark is present and the surrounding surface is even and featureless.
+
+[iron sheet ash]
+One or a few compact, very dark rounded blobs on a plain medium grey surface.
+Small dark specks cluster around each blob.
+Faint blurry tails often trail downward from the spots like drips or a spray.
+The marks have strong contrast and irregular edges, and most of the image stays clean.
+
+[oxide scale of plate system]
+A large elongated vertical patch with pointed ends on a finely mottled grey surface.
+The inside of the patch is dark and rough, broken up by bright white flakes and small holes.
+The patch is shaped like a spindle or leaf, with a ragged, feathery outline.
+It has strong contrast and covers a tall narrow part of the image.
+
+[oxide scale of temperature system]
+Many tiny dark dots and short flecks scattered over the whole grey surface.
+The small pits are irregular in shape, separate from each other and fairly evenly spread.
+There is no single large mark and no clear direction.
+The contrast is moderate and the overall look is a speckled, pockmarked texture.
+
+[red iron sheet]
+Numerous dark irregular blotches of different sizes on a grainy grey surface.
+The blotches are stretched vertically and line up in loose columns.
+Their edges are sharp and jagged, and some merge into long broken dark bands.
+The marks are flat, clearly darker than the background, and spread across much of the image.
+
+[slag inclusion]
+Vertical bands or streaks with a rough, uneven, three-dimensional surface.
+Bright glossy highlights sit next to deep black cracks and gaps.
+The width varies from a thin beaded line to a broad wrinkled strip covering much of the image.
+The outline is very irregular and the contrast with the smooth grey background is strong.
+
+[surface scratch]
+Thin, straight, dark vertical lines on a uniform grey surface.
+The lines are long and narrow, often running the full height of the image.
+There may be a single line or a few parallel lines spaced apart.
+The lines have sharp edges and constant width, with little other texture around them.
